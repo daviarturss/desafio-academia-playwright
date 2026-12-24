@@ -22,7 +22,7 @@ Funcionalidade: Login na plataforma do banco e deposito de 100
    Contexto: 
     Dado que estou logado na plataforma
 
-   Cenário: Acesso o Banco QA
+   Cenário: Acesso o Banco QA e faço depósito
     Quando acesso a página de depósito
     E vejo o formulário de adicionar saldo
     E preencho o valor do depósito com 100 reais

@@ -1,9 +1,7 @@
 #language: pt
 @desafioapi
-Funcionalidade: API da plataforma Testa aí QA
-  Como QA
-  Quero testar a API sem abrir o navegador
-  Para validar as regras de forma rápida
+Funcionalidade: Funcionalidade: API da plataforma Testa aí QA - Depósito
+
 
   Cenário: Cadastrar um usuário pela API
     Quando cadastro um novo usuário pela API
@@ -22,11 +20,7 @@ Funcionalidade: API da plataforma Testa aí QA
     Então a API responde com o status 200
     E a resposta traz um token de acesso
 
-Funcionalidade: API da plataforma Testa aí QA - Depósito
-
   Cenário: Depositar saldo pela API
-    Dado que cadastrei um novo usuário pela API
-    E fiz login pela API obtendo um token de acesso
     Quando deposito 100 reais na conta do usuário pela API
     Então a API responde com o status 200
     E a resposta traz a mensagem "Saldo adicionado com sucesso."
