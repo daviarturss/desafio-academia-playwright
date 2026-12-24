@@ -5,8 +5,9 @@ export class HomePage {
     this.saudacao = page.getByTestId('header-user-name');
     this.botaoBanco = page.getByTestId('module-btn-banking');
   }
-}
+
 
 async acessarBanco() {
   await this.botaoBanco.click();
+}
 }

@@ -6,10 +6,12 @@ export class BankingPage {
     this.botaoDeposito = page.getByTestId('deposit-submit');
   }
 
- async preencher(ValorDeposito) {
+ async preencher(valor) {
     await this.campoValorDeposito.fill(100);
   }
 
-
+    async clicarDeposito() {
+    await this.botaoDeposito.click();
+    }
 }
 
