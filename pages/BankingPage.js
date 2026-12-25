@@ -7,7 +7,7 @@ export class BankingPage {
     this.mensagemStatus = page.getByRole('status');
   }
 
- async preencher(valor) {
+ async preencher() {
     await this.campoValorDeposito.fill("100");
   }
 

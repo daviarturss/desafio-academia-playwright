@@ -10,5 +10,5 @@ Funcionalidade: Login na plataforma e deposito de saldo
     Quando acesso a página de depósito
     E vejo o formulário de adicionar saldo
     E preencho o valor do depósito com 100 reais
-    E clico no botão "Adicionar saldo"
+    E clico no botão de adicionar saldo
     Então vejo a mensagem de status "Saldo adicionado com sucesso."

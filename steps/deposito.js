@@ -14,12 +14,12 @@ When('vejo o formulário de adicionar saldo', async ({ page }) => {
   await expect(bankingPage.campoValorDeposito).toBeVisible();
 });
 
-When('preencho o valor do depósito com {int} reais', async ({ page }, valor) => {
+When('preencho o valor do depósito com 100 reais', async ({ page }) => {
   const bankingPage = new BankingPage(page);
   await bankingPage.preencher(String(100));
 });
 
-When('clico no botão {string}', async ({ page }, nomeBotao) => {
+When('clico no botão de adicionar saldo', async ({ page }) => {
   const bankingPage = new BankingPage(page);
   await bankingPage.clicarDeposito();
 });
