@@ -13,4 +13,4 @@ Testes automatizados desafio Banking (https://projeto-front-automacao.vercel.app
 1. Instale as dependências: `npm install`
 2. Instale o navegador: `npx playwright install chromium`
 3. Copie o `.env.example` para `.env` e coloque o seu usuário do site
-4. Rode os testes do desafio: 'npm test -- --grep "@desafio"
+4. Rode os testes do desafio: ` npm test -- --grep "@desafio"`
