@@ -1,4 +1,4 @@
-# Academia de Automação: Playwright + Cucumber
+# Desafio de Automação: Playwright + Cucumber
 
 Testes automatizados da plataforma [Testa aí QA] <br>
 Testes automatizados desafio Banking (https://projeto-front-automacao.vercel.app/).
