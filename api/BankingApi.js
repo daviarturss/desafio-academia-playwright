@@ -3,7 +3,7 @@ export class BankingApi {
     this.request = request;
   }
 
-  async depositar(token, valor) {
+  async depositar(token) {
     return await this.request.post('/api/banking/deposits', {
       headers: {
         Authorization: `Bearer ${token}`,
