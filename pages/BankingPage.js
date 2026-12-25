@@ -7,7 +7,7 @@ export class BankingPage {
   }
 
  async preencher(valor) {
-    await this.campoValorDeposito.fill(100);
+    await this.campoValorDeposito.fill("100");
   }
 
     async clicarDeposito() {
