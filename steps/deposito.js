@@ -1,5 +1,5 @@
 import { expect } from '@playwright/test';
-import { When } from '../support/bdd.js';
+import { When, Then } from '../support/bdd.js';
 import { BankingPage } from '../pages/BankingPage.js';
 import { HomePage } from '../pages/HomePage.js';
 
@@ -22,4 +22,10 @@ When('preencho o valor do depósito com {int} reais', async ({ page }, valor) =>
 When('clico no botão {string}', async ({ page }, nomeBotao) => {
   const bankingPage = new BankingPage(page);
   await bankingPage.clicarDeposito();
+});
+
+Then('vejo a mensagem de status {string}', async ({ page }, mensagem) => {
+  const bankingPage = new BankingPage(page);
+  await expect(bankingPage.mensagemStatus).toBeVisible();
+  await expect(bankingPage.mensagemStatus).toContainText(mensagem);
 });
