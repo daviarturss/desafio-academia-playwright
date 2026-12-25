@@ -1,9 +1,11 @@
 # Academia de Automação: Playwright + Cucumber
 
-Testes automatizados da plataforma [Testa aí QA](https://projeto-front-automacao.vercel.app/).
+Testes automatizados da plataforma [Testa aí QA]
+Testes automatizados desafio Banking (https://projeto-front-automacao.vercel.app/).
 
 #Pré-requisitos
 -Node.js versão 20.12 ou superior
+-Criar usuário no site antes de rodar os testes.
 
 ## Como rodar
 
